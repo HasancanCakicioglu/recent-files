@@ -7,7 +7,7 @@ This file documents all important changes to the "recent-files" extension.
 ### Added Features
 - ✅ Project-based file tracking system
 - ✅ Data storage with workspace storage
-- ✅ "Recent Files" tree view in Explorer panel
+- ✅ Custom "Recent Files" Activity Bar panel
 - ✅ Favorite files system (star icon)
 - ✅ File removal (trash icon) and clear all features
 - ✅ Context menu integration

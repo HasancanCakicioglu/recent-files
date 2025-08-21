@@ -1,6 +1,6 @@
 {
-  "name": "recent-files",
-  "displayName": "Recent Files",
+  "name": "recent-files-navigator",
+  "displayName": "Recent Files Navigator",
   "description": "A list that shows the most recently opened files in the project. It helps users quickly navigate back to files they were working on without searching manually.",
   "version": "0.0.1",
   "engines": {
@@ -9,6 +9,11 @@
   "categories": [
     "Other"
   ],
+  "icon": "recentfiles.png",
+  "galleryBanner": {
+    "color": "#2d2d30",
+    "theme": "dark"
+  },
   "keywords": [
     "recent",
     "files",
@@ -16,23 +21,23 @@
     "navigation",
     "workspace"
   ],
-  "homepage": "https://github.com/yourusername/recent-files",
+  "homepage": "https://github.com/HasancanCakicioglu/recent-files",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/recent-files.git"
+    "url": "https://github.com/HasancanCakicioglu/recent-files.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/recent-files/issues"
+    "url": "https://github.com/HasancanCakicioglu/recent-files/issues"
   },
   "author": {
-    "name": "Your Name",
-    "email": "your.email@example.com"
+    "name": "Hasancan Çakıcıoğlu",
+    "email": "hckapplications@gmail.com"
   },
   "license": "MIT",
   "activationEvents": [
     "onStartupFinished"
   ],
-  "publisher": "your-publisher-name",
+  "publisher": "hck-apps",
   "main": "./dist/extension.js",
   "contributes": {
     "views": {
@@ -40,7 +45,8 @@
         {
           "id": "recentFilesExplorer",
           "name": "Recent Files",
-          "when": "workbenchState != empty"
+          "when": "true",
+          "visibility": "visible"
         }
       ]
     },

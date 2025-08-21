@@ -14,10 +14,11 @@ This VS Code extension tracks recently used files on a per-project basis and pro
 - Favorite files always appear at the top of the list
 - Favorite status is preserved when VS Code is restarted
 
-### 🗂️ **Tree View Panel**
-- "Recent Files" section in the Explorer panel
+### 🗂️ **Custom Activity Bar Panel**
+- Dedicated "Recent Files" section in the Activity Bar (sidebar)
 - File names and relative paths are visible
 - Icons based on file type
+- Always visible and accessible
 
 ### 🎮 **Interactive Controls**
 - **File Opening**: Click on file name to open directly
@@ -25,12 +26,29 @@ This VS Code extension tracks recently used files on a per-project basis and pro
 - **Remove**: Use trash icon to remove from list
 - **Clear All**: Option to clear entire list
 
+## 📥 Installation
+
+### From VSIX Package
+1. Download the latest `.vsix` file from the [Releases](https://github.com/HasancanCakicioglu/recent-files/releases) page
+2. Open VS Code
+3. Press `Ctrl+Shift+P` (Windows/Linux) or `Cmd+Shift+P` (Mac) to open Command Palette
+4. Type "Extensions: Install from VSIX..."
+5. Select the downloaded `.vsix` file
+6. Restart VS Code if prompted
+
+### From Source Code
+1. Clone the repository: `git clone https://github.com/HasancanCakicioglu/recent-files.git`
+2. Navigate to the project directory: `cd recent-files`
+3. Install dependencies: `npm install`
+4. Build the extension: `npm run package`
+5. Install the generated `.vsix` file
+
 ## 📋 Usage
 
 ### Basic Usage
 1. **Extension Activation**: Automatically activates when workspace is opened
 2. **File Tracking**: Files are automatically added to the list when opened
-3. **Quick Access**: Click on files from the "Recent Files" section in the Explorer panel
+3. **Quick Access**: Click on files from the "Recent Files" section in the Activity Bar
 
 ### Keyboard Shortcuts
 - `Ctrl+Alt+F` (Windows/Linux) / `Cmd+Alt+F` (Mac): Toggle favorite for active file
@@ -44,9 +62,11 @@ This VS Code extension tracks recently used files on a per-project basis and pro
 
 ### VS Code API Usage
 - `vscode.window.onDidChangeActiveTextEditor`: File opening tracking
-- `vscode.window.createTreeView`: Sidebar panel
+- `vscode.window.createTreeView`: Custom Activity Bar panel
 - `vscode.workspace.getWorkspaceFolder`: Project-based storage
 - `vscode.commands.registerCommand`: Command handlers
+- `viewsContainers.activitybar`: Custom Activity Bar container
+- `vscode.workspace.workspaceState`: Data persistence per workspace
 
 ### Data Storage
 - Separate data storage for each workspace
